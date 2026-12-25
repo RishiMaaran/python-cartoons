@@ -20,6 +20,16 @@ python render.py quiz         # the whole film, saved to out/quiz.mp4
 python render.py lift 14 20   # only seconds 14 to 20
 ```
 
+## Make your own banner
+
+[![An animated banner with a supercar under an eclipse](https://raw.githubusercontent.com/RishiMaaran/RishiMaaran/main/banner.webp)](banner.py)
+
+```bash
+pip install pillow
+python banner.py banner.webp YOURNAME    # about 10 letters fit
+python avatar.py avatar.png ice          # or void, or gold
+```
+
 ## How a film is made
 
 1. [`voices.py`](voices.py) holds the script. It records each line and saves when every phrase starts.
