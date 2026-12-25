@@ -1,0 +1,5 @@
+out/
+__pycache__/
+.venv/
+*.onnx
+voices-v1.0.bin

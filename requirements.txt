@@ -1,0 +1,9 @@
+skia-python
+numpy
+scipy
+soundfile
+
+# only for voices.py, which re-records the dialogue
+kokoro-onnx
+onnx
+onnxruntime

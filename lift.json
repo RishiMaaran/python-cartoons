@@ -1,0 +1,410 @@
+[
+ {
+  "n": 0,
+  "role": "applicant",
+  "t": 0.0,
+  "end": 3.7170833333333335,
+  "spoken": 3.607083333333333,
+  "caps": [
+   [
+    0,
+    "The elevator at"
+   ],
+   [
+    0.9376,
+    "my job interview"
+   ],
+   [
+    2.1876,
+    "didn't have"
+   ],
+   [
+    2.7126,
+    "floor numbers."
+   ]
+  ]
+ },
+ {
+  "n": 1,
+  "role": "applicant",
+  "t": 3.7170833333333335,
+  "end": 5.200541666666667,
+  "spoken": 4.840541666666667,
+  "caps": [
+   [
+    0,
+    "It had"
+   ],
+   [
+    0.3905,
+    "ages."
+   ]
+  ]
+ },
+ {
+  "n": 2,
+  "role": "applicant",
+  "t": 5.200541666666667,
+  "end": 6.487541666666667,
+  "spoken": 6.397541666666666,
+  "caps": [
+   [
+    0,
+    "I was"
+   ],
+   [
+    0.3972,
+    "twenty two."
+   ]
+  ]
+ },
+ {
+  "n": 3,
+  "role": "applicant",
+  "t": 6.487541666666667,
+  "end": 8.9145,
+  "spoken": 8.6045,
+  "caps": [
+   [
+    0,
+    "Only one button"
+   ],
+   [
+    0.9787,
+    "lit up."
+   ],
+   [
+    1.6038,
+    "Thirty."
+   ]
+  ]
+ },
+ {
+  "n": 4,
+  "role": "applicant",
+  "t": 8.9145,
+  "end": 11.131708333333334,
+  "spoken": 11.081708333333333,
+  "caps": [
+   [
+    0,
+    "Above it,"
+   ],
+   [
+    0.5882,
+    "somebody had"
+   ],
+   [
+    1.1633,
+    "scratched a warning."
+   ]
+  ]
+ },
+ {
+  "n": 5,
+  "role": "applicant",
+  "t": 11.131708333333334,
+  "end": 13.820083333333333,
+  "spoken": 13.630083333333333,
+  "caps": [
+   [
+    0,
+    "Whatever you do,"
+   ],
+   [
+    1.0935,
+    "don't let"
+   ],
+   [
+    1.4685,
+    "the doors close."
+   ]
+  ]
+ },
+ {
+  "n": 6,
+  "role": "applicant",
+  "t": 13.820083333333333,
+  "end": 15.577916666666667,
+  "spoken": 15.487916666666667,
+  "caps": [
+   [
+    0,
+    "I jammed"
+   ],
+   [
+    0.5921,
+    "my hand"
+   ],
+   [
+    1.0671,
+    "between them."
+   ]
+  ]
+ },
+ {
+  "n": 7,
+  "role": "applicant",
+  "t": 15.577916666666667,
+  "end": 17.419916666666666,
+  "spoken": 16.95991666666667,
+  "caps": [
+   [
+    0,
+    "My reflection"
+   ],
+   [
+    0.9,
+    "didn't."
+   ]
+  ]
+ },
+ {
+  "n": 8,
+  "role": "applicant",
+  "t": 17.419916666666666,
+  "end": 18.807041666666667,
+  "spoken": 18.587041666666668,
+  "caps": [
+   [
+    0,
+    "He just"
+   ],
+   [
+    0.4793,
+    "smiled."
+   ]
+  ]
+ },
+ {
+  "n": 9,
+  "role": "applicant",
+  "t": 18.807041666666667,
+  "end": 20.198125,
+  "spoken": 19.938125,
+  "caps": [
+   [
+    0,
+    "And pressed"
+   ],
+   [
+    0.5717,
+    "thirty."
+   ]
+  ]
+ },
+ {
+  "n": 10,
+  "role": "applicant",
+  "t": 20.198125,
+  "end": 22.174125,
+  "spoken": 21.784125,
+  "caps": [
+   [
+    0,
+    "The ride took"
+   ],
+   [
+    0.7388,
+    "eight seconds."
+   ]
+  ]
+ },
+ {
+  "n": 11,
+  "role": "applicant",
+  "t": 22.174125,
+  "end": 24.745375,
+  "spoken": 24.715375,
+  "caps": [
+   [
+    0,
+    "When the doors"
+   ],
+   [
+    0.6077,
+    "opened, my suit"
+   ],
+   [
+    1.6327,
+    "was too tight."
+   ]
+  ]
+ },
+ {
+  "n": 12,
+  "role": "applicant",
+  "t": 24.745375,
+  "end": 27.200083333333332,
+  "spoken": 26.980083333333333,
+  "caps": [
+   [
+    0,
+    "My phone had"
+   ],
+   [
+    0.7972,
+    "eight years"
+   ],
+   [
+    1.2972,
+    "of missed calls."
+   ]
+  ]
+ },
+ {
+  "n": 13,
+  "role": "applicant",
+  "t": 27.200083333333332,
+  "end": 28.781541666666666,
+  "spoken": 28.721541666666667,
+  "caps": [
+   [
+    0,
+    "A woman at"
+   ],
+   [
+    0.5411,
+    "the desk"
+   ],
+   [
+    0.9661,
+    "looked up."
+   ]
+  ]
+ },
+ {
+  "n": 14,
+  "role": "applicant",
+  "t": 28.781541666666666,
+  "end": 31.309208333333334,
+  "spoken": 31.049208333333333,
+  "caps": [
+   [
+    0,
+    "She slid"
+   ],
+   [
+    0.5921,
+    "my r\u00e9sum\u00e9"
+   ],
+   [
+    1.3671,
+    "across the table."
+   ]
+  ]
+ },
+ {
+  "n": 15,
+  "role": "recruiter",
+  "t": 31.309208333333334,
+  "end": 33.041125,
+  "spoken": 32.651125,
+  "caps": [
+   [
+    0,
+    "Just one"
+   ],
+   [
+    0.6525,
+    "question."
+   ]
+  ]
+ },
+ {
+  "n": 16,
+  "role": "recruiter",
+  "t": 33.041125,
+  "end": 35.877875,
+  "spoken": 35.147875,
+  "caps": [
+   [
+    0,
+    "Can you explain"
+   ],
+   [
+    0.8832,
+    "this eight year"
+   ],
+   [
+    1.6332,
+    "gap?"
+   ]
+  ]
+ },
+ {
+  "n": 17,
+  "role": "applicant",
+  "t": 35.877875,
+  "end": 38.41204166666667,
+  "spoken": 38.29204166666667,
+  "caps": [
+   [
+    0,
+    "The elevator"
+   ],
+   [
+    0.6626,
+    "was fiction."
+   ],
+   [
+    1.5126,
+    "This part isn't."
+   ]
+  ]
+ },
+ {
+  "n": 18,
+  "role": "applicant",
+  "t": 38.41204166666667,
+  "end": 43.238166666666665,
+  "spoken": 43.07816666666667,
+  "caps": [
+   [
+    0,
+    "This junior"
+   ],
+   [
+    0.6722,
+    "developer job"
+   ],
+   [
+    1.9722,
+    "actually requires"
+   ],
+   [
+    3.1222,
+    "eight years"
+   ],
+   [
+    3.6972,
+    "of experience."
+   ]
+  ]
+ },
+ {
+  "n": 19,
+  "role": "applicant",
+  "t": 43.238166666666665,
+  "end": 46.14941666666667,
+  "spoken": 45.46941666666667,
+  "caps": [
+   [
+    0,
+    "That's why"
+   ],
+   [
+    0.5555,
+    "we built"
+   ],
+   [
+    0.9805,
+    "Actually Entry"
+   ],
+   [
+    1.8555,
+    "Level."
+   ]
+  ]
+ }
+]
